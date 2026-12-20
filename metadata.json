@@ -1,0 +1,6 @@
+{
+  "name": "AlphaSort",
+  "description": "Practice SSC Class 10 English alphabetical order with Tap-to-Arrange and MCQ modes, instant mistake coaching, and Marathi, Hinglish, and English support.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
